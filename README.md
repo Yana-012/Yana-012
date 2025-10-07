@@ -28,7 +28,7 @@ Welcome to my GitHub! I’m passionate about building **beautiful, user-friendly
 `HTML` | `CSS` | `JavaScript` | `TypeScript` | `Python` | `Java` | `C` | `C#` | `.Net` 
 
 **Frameworks & Libraries:**  
-`Angular` | `Ionic` | `Spring Boot` | `Express.js` | `Bootstrap` | `Material UI`
+`Angular` | `Ionic` | `React` |`Spring Boot` | `Express.js` | `Bootstrap` | `Material UI` 
 
 **Databases:**  
 `MySQL` | `MongoDB` 
